@@ -1,10 +1,7 @@
 // Copyright 2023-2026 ShenMian
 // License(Apache-2.0)
 
-#include <iostream>
-#include <print>
-#include <stdexcept>
-#include <string>
+import std;
 
 import gomoku;
 

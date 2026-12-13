@@ -5,12 +5,10 @@ module;
 
 #include <SFML/Graphics.hpp>
 #include <SFML/System/Vector2.hpp>
-#include <array>
-#include <optional>
-#include <ranges>
-#include <vector>
 
 export module board;
+
+import std;
 
 export enum class Piece { Empty, Black, White, Highlight };
 

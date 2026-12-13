@@ -5,16 +5,10 @@ module;
 
 #include <SFML/Graphics.hpp>
 #include <SFML/Network.hpp>
-#include <algorithm>
-#include <array>
-#include <cstdint>
-#include <iostream>
-#include <print>
-#include <ranges>
-#include <stdexcept>
-#include <string>
 
 export module gomoku;
+
+import std;
 
 import board;
 
