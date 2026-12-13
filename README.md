@@ -19,18 +19,18 @@ The rules are **free-style** and there are no forbidden moves. Players can decid
 
 ### Keyboard
 
-| Key                                        | Action          |
-| ------------------------------------------ | --------------- |
-| `Space`                                    | Place piece     |
-| `Backspace`                                | Undo            |
-| `W`/`A`/`S`/`D`/`Up`/`Down`/`Left`/`Right` | Move the cursor |
+| Key                                                                                                                    | Action          |
+| ---------------------------------------------------------------------------------------------------------------------- | --------------- |
+| <kbd>Space</kbd>                                                                                                       | Place piece     |
+| <kbd>Backspace</kbd>                                                                                                   | Undo            |
+| <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd></br><kbd>Up</kbd>/<kbd>Down</kbd>/<kbd>Left</kbd>/<kbd>Right</kbd> | Move the cursor |
 
 ### Controller
 
-| Key          | Action          |
-| ------------ | --------------- |
-| `A`/`Cross`  | Place piece     |
-| `B`/`Circle` | Undo            |
-| D-pad        | Move the cursor |
+| Key                            | Action          |
+| ------------------------------ | --------------- |
+| <kbd>A</kbd>/<kbd>Cross</kbd>  | Place piece     |
+| <kbd>B</kbd>/<kbd>Circle</kbd> | Undo            |
+| D-pad                          | Move the cursor |
 
 [SFML]: https://github.com/SFML/SFML
