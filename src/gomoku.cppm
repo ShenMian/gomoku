@@ -116,8 +116,21 @@ export class Gomoku {
             std::string ip;
             std::cin >> ip;
 
-            while (socket.connect(sf::IpAddress::resolve(ip).value(), port)
-                   != sf::Socket::Status::Done) {
+            const auto addresses = sf::Dns::resolve(ip);
+            if (!addresses.has_value() || addresses->empty()) {
+                throw std::runtime_error("failed to resolve host address");
+            }
+
+            // Prefer an IPv4 address, as the listener only listens on IPv4.
+            const auto ipv4_address = std::ranges::find_if(
+                *addresses,
+                [](const sf::IpAddress& address) { return address.isV4(); }
+            );
+            const sf::IpAddress address = ipv4_address != addresses->end()
+                ? *ipv4_address
+                : addresses->front();
+
+            while (socket.connect(address, port) != sf::Socket::Status::Done) {
                 std::println("Retrying...");
             }
         } else if (choice == "2") {
